@@ -1,0 +1,14 @@
+body {
+   background-color: rgb(150, 91, 138);    ;
+}
+table{
+    margin: auto;
+}
+a{
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
